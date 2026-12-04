@@ -1,0 +1,1 @@
+Test cases and their results, such as login, adding students, editing, and deleting records.
